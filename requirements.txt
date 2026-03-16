@@ -1,0 +1,9 @@
+langgraph
+langchain
+langchain-community
+langchain-openai
+tavily-python
+pydantic
+tiktoken
+streamlit
+reportlab
